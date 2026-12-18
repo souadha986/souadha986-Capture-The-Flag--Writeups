@@ -5,7 +5,7 @@
 - **Platform:** Hack The Box
 - **Operating System:** Linux
 - **Difficulty:** Easy
-- **Status:** In Progress
+- **Status:** Finished
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/59d98269-ce87-464b-9267-943bb5b0d005" />
 
 ## 2.About
