@@ -1,6 +1,5 @@
 # Capture The Flag Write-ups
-
-A collection of  penetration testing write-ups covering enterprise network security, network reconnaissance, enumeration, exploitation, payloads, privilege escalation, and post-exploitation,web exploitation,cryptography..etc.
+A collection of penetration testing write-ups covering enterprise network security, network reconnaissance and enumeration, exploitation, payload development, privilege escalation, post-exploitation, web application security, cryptography, and more.
 
 ## Platforms
 - Hack The Box
