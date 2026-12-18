@@ -1,14 +1,6 @@
-# Network Pentesting Writeups
+# Capture The Flag Write-ups
 
-A collection of network penetration testing write-ups covering enterprise network security, network reconnaissance, enumeration, exploitation, payloads, privilege escalation, and post-exploitation.
-
-## Topics
-- Network Reconnaissance & Enumeration
-- Enterprise Network Penetration Testing
-- Exploitation & Payloads
-- Linux Privilege Escalation
-- Windows Privilege Escalation
-- Post-Exploitation
+A collection of  penetration testing write-ups covering enterprise network security, network reconnaissance, enumeration, exploitation, payloads, privilege escalation, and post-exploitation,web exploitation,cryptography..etc.
 
 ## Platforms
 - Hack The Box
