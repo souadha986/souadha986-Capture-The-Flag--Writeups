@@ -224,7 +224,11 @@ This helped me understand how Langflow stored application data.
 
 One interesting table was `variable`, which contained an encrypted OpenAI API key.
 
-However, decrypting that value did not provide the credential I needed.
+Earlier, I had discovered the application's `secret_key` in its configuration files. Since Fernet uses a secret key for symmetric encryption and decryption, I attempted to use the discovered key to decrypt the stored API key.
+
+However, the attempt did not produce a usable credential. I kept encountering invalid-token errors when trying to use the recovered value.
+
+This suggested that the stored API key was not the credential I needed, or that the discovered secret key was not the correct key for decrypting that particular value. I therefore treated this as a dead end and continued exploring other attack paths.
 
 I then investigated the environment of the container's initial process:
 
